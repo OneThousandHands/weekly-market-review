@@ -14,8 +14,6 @@ W każdą niedzielę publikujemy bezpłatny przegląd rynku krypto: co się rusz
 - **Kto zyskał, kto stracił**: które monety i o ile.
 - **Cisza czy burza**: jak nerwowy był rynek w porównaniu z poprzednimi tygodniami.
 - **Kupujący czy sprzedający**: która strona była aktywniejsza.
-- **Na co patrzeć**: daty i wydarzenia nadchodzącego tygodnia.
-- **Spojrzenie wstecz**: co pisaliśmy ostatnio i co naprawdę się stało, także wtedy, gdy się myliliśmy.
 
 Wszystkie wydania zostają w folderze [`reviews`](reviews), więc każdy może je później sprawdzić.
 

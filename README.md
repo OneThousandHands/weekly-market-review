@@ -14,8 +14,6 @@ Every Sunday we publish a free review of the crypto market: what moved, how hard
 - **Winners and losers**: which coins rose, which fell, and by how much.
 - **Calm or storm**: how nervous the market was compared with the weeks before.
 - **Buyers or sellers**: which side was more active.
-- **What to watch**: dates and events of the coming week.
-- **Looking back**: what we wrote last time and what really happened, also when we were wrong.
 
 All issues stay in the [`reviews`](reviews) folder, so anyone can check them later.
 
